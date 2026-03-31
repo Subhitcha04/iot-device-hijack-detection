@@ -1,2 +1,8 @@
-echo "Data Preprocessing/iot23_combined.csv" > .gitignore
-echo "Data_Preprocessing/iot23_combined.csv" >> .gitignore
+node_modules/
+build/
+.env
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.sav
+*.joblib
